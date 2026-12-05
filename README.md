@@ -59,7 +59,7 @@ runs a built exFAT image over X11.
   without an accompanying app change.
 - Do not commit builds, downloaded dependencies, catalogue data or credentials.
 - Report what you changed, what you tested, and what you could not test on real hardware. Only a
-  jailbroken PS5 counts as hardware validation.
+  jPS5 counts as hardware validation.
 
 ## Licence and attribution
 
