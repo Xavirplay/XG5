@@ -1,0 +1,12 @@
+node_modules/
+.deps/
+.build/
+dist/
+runs/
+run/
+*.exfat
+*.exfat.zip
+04_Releases/
+*.log
+.DS_Store
+__pycache__/

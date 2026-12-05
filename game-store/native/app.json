@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../ps5-react/app.schema.json",
+  "titleId": "PPSA07070",
+  "contentId": "UP9000-PPSA07070_00-XG50000000000000",
+  "name": "XG5",
+  "version": "01.000.000",
+  "render": {
+    "width": 1920,
+    "height": 1080
+  },
+  "surface": {
+    "width": 1920,
+    "height": 1080
+  },
+  "timeoutSeconds": 0,
+  "networking": true,
+  "filesystemAccess": "console",
+  "resources": [
+    "i18n/locales"
+  ],
+  "textFonts": [
+    "chinese",
+    "japanese",
+    "devanagari",
+    "bengali",
+    "arabic",
+    "persian"
+  ]
+}
