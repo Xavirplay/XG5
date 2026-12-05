@@ -1,9 +1,9 @@
 # XG5
 
-A game store for jailbroken PS5 consoles, built as homebrew in the style of the console's own
+A game store for PS5 consoles, built as homebrew in the style of the console's own
 store. Browsing, search, game pages, downloads, extraction and installation all run on the console.
 
-XG5 is built with **[PS5 React](https://github.com/whiteravix/ps5-react)**, an open homebrew
+XG5 is built with an open homebrew
 framework: React/JSX on QuickJS, a C++ native host and a software renderer, packaged with the
 open-source ps5-payload SDK. It does not use Unity, Unreal or Sony's licensed SDK.
 
