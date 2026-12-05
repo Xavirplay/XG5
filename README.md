@@ -1,6 +1,6 @@
 # XG5
 
-A game store for PS5 consoles, built as homebrew in the style of the console's own
+A Persian game store for PS5 consoles, built as homebrew in the style of the console's own
 store. Browsing, search, game pages, downloads, extraction and installation all run on the console.
 
 XG5 is built with an open homebrew
