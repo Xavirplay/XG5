@@ -1,3 +1,4 @@
+{% raw %}
 # Animation
 
 PS5 React animates with a Motion-style API (`motion.View`, `AnimatePresence`)
@@ -514,3 +515,5 @@ slow ones read as lag.
   so they never compete with focus or cost frame time.
 - **One focus signal.** Combine a lift with a single highlight; do not also
   pulse, recolor, and scale the same element.
+
+{% endraw %}
