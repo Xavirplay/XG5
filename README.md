@@ -67,6 +67,3 @@ The app and engine are licensed under **GPL-3.0-or-later** with the additional a
 `LICENSE-ATTRIBUTION`; see `game-store/LICENSE`, `ps5-react/LICENSE` and `ps5-react/NOTICE` for the
 third-party notices.
 
-XG5 is unofficial homebrew. It is not affiliated with, endorsed by or supported by Sony Interactive
-Entertainment. "PlayStation" and "PS5" are trademarks of Sony Interactive Entertainment. Use it only
-on a console you own and are permitted to modify.
