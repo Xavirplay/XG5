@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="assets/xg5-logo.webp" alt="XG5 logo" width="420">
+ <img width="700" height="700" alt="l" src="https://github.com/user-attachments/assets/41458dad-f0a6-4ff2-b9e8-dcfd80ccee23" />
+
 </p>
 
 <h1 align="center">XG5</h1>
