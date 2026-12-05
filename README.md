@@ -1,4 +1,17 @@
-# XG5
+<p align="center">
+  <img src="assets/xg5-logo.webp" alt="XG5 logo" width="420">
+</p>
+
+<h1 align="center">XG5</h1>
+
+<p align="center">
+  <a href="https://t.me/XG5store">
+    <img alt="Telegram — @XG5store" src="https://img.shields.io/badge/Telegram-Join%20XG5-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+  </a>
+  <a href="https://x.com/Xavirplay">
+    <img alt="Follow XG5 on X — @Xavirplay" src="https://img.shields.io/badge/Follow%20on-X-000000?style=for-the-badge&logo=x&logoColor=white">
+  </a>
+</p>
 
 A Persian game store for PS5 consoles, built as homebrew in the style of the console's own
 store. Browsing, search, game pages, downloads, extraction and installation all run on the console.
