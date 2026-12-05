@@ -1,9 +1,9 @@
 <div align="center">
 
-# XG5
+# XG5 🟩⬜🟥 𓄂𓆃
 
 
-**The game store for P5**
+**Persian game store for P5**
 
 <img width="250" height="250" alt="l" src="https://github.com/user-attachments/assets/9688a20a-8e6c-49bb-a8eb-2b6e831423cf" />
 
