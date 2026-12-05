@@ -1,6 +1,7 @@
 <div align="center">
 
-# XG5 🟩⬜🟥 𓄂𓆃
+# XG5
+🟩⬜🟥 𓄂𓆃
 
 
 **Persian game store for P5**
